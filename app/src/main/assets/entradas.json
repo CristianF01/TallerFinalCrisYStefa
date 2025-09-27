@@ -1,0 +1,18 @@
+[
+  {
+    "titulo": "Primer día",
+    "contenido": "Hoy aprendí sobre Intents y JSON.",
+    "fecha": "2025-09-26"
+  },
+  {
+    "titulo": "Segundo día",
+    "contenido": "Estoy mostrando datos desde un archivo plano.",
+    "fecha": "2025-09-25"
+  },
+
+  {
+    "titulo": "Tercer dia",
+    "contenido": "Archivos planos json",
+    "fecha": "2025-09-25"
+  }
+]
